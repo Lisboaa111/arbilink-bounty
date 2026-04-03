@@ -16,6 +16,7 @@ export const TOKENS = {
   LINK: '0xf97f4df75117a78c1A5a0DBb814Af92458539FB4',
   UNI: '0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0',
   DAI: '0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1',
+  RDNT: '0x3082cc23568ea640225c2467653db90e9250aaa0',
 } as const;
 
 // ============================================================
@@ -41,6 +42,7 @@ export const TOKEN_DECIMALS: Record<string, number> = {
   [TOKENS.LINK]: 18,
   [TOKENS.UNI]: 18,
   [TOKENS.DAI]: 18,
+  [TOKENS.RDNT]: 18,
   // Sepolia
   [SEPOLIA_TOKENS.WETH]: 18,
   [SEPOLIA_TOKENS.USDC]: 6,
@@ -58,6 +60,7 @@ export const TOKEN_NAMES: Record<string, string> = {
   [TOKENS.LINK]: 'LINK',
   [TOKENS.UNI]: 'UNI',
   [TOKENS.DAI]: 'DAI',
+  [TOKENS.RDNT]: 'RDNT',
   // Sepolia
   [SEPOLIA_TOKENS.WETH]: 'WETH',
   [SEPOLIA_TOKENS.USDC]: 'USDC',
