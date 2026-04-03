@@ -14,7 +14,7 @@ Built for the [ArbiLink Agentic Bounty](https://www.notion.so/arbitrumfoundation
 | [Uniswap V3](https://uniswap.org) | DEX | Token prices, swap quotes | Swap execution | Limited |
 | [Aave V3](https://aave.com) | Lending | Reserve rates, user positions | Supply, withdraw, borrow, repay | Yes |
 | [Camelot](https://camelot.exchange) | DEX (Arbitrum-native) | Pool count, swap quotes, pair lookup | Swap execution | Yes |
-| [Chainlink](https://chain.link) | Oracle | 7 price feeds (ETH, BTC, ARB, LINK, USDC, DAI, GMX) | — | — |
+| [Chainlink](https://chain.link) | Oracle | 8 price feeds (ETH, BTC, ARB, LINK, USDC, DAI, GMX, UNI) | — | — |
 | [Radiant V2](https://radiant.capital) | Lending (Arbitrum-native) | Reserve rates, user positions | — | — |
 | [Pendle](https://pendle.finance) | Yield tokenization | Markets, implied APY, liquidity | — | — |
 | [Gains Network](https://gains.trade) | Perp DEX (Arbitrum-native) | GNS token supply, contract status | — | Yes |
