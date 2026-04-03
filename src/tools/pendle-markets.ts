@@ -27,9 +27,14 @@ export async function getPendleMarkets(network: Network = 'mainnet'): Promise<Pe
   }
 
   const chainId = 42161;
-  const res = await fetch(`${PENDLE_API_BASE}/v1/${chainId}/markets?order_by=name%3A1&skip=0&limit=50`);
-  if (!res.ok) throw new Error(`Pendle API error: ${res.status}`);
-  const data = await res.json();
+  let data: any;
+  try {
+    const res = await fetch(`${PENDLE_API_BASE}/v1/${chainId}/markets?order_by=name%3A1&skip=0&limit=50`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    data = await res.json();
+  } catch (err) {
+    return [{ name: 'N/A', address: '', expiry: '', ptAddress: '', ytAddress: '', impliedApy: 'N/A', underlyingApy: 'N/A', liquidity: 'N/A', network: 'arbitrum-one (Pendle API unreachable)', protocol: 'pendle' }];
+  }
   const markets = data.results || data;
 
   return (markets as any[]).map((m: any) => ({
