@@ -1,0 +1,31 @@
+{
+  "name": "arbilink-defi-intelligence",
+  "version": "1.0.0",
+  "description": "Arbitrum DeFi Intelligence Agent — AI agent skill for reading real-time DeFi data from Arbitrum",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "register": "tsx src/register-agent.ts",
+    "test:gmx": "tsx src/tools/gmx-markets.ts",
+    "test:wallet": "tsx src/tools/wallet-reader.ts",
+    "test:prices": "tsx src/tools/token-prices.ts",
+    "test:quote": "tsx src/tools/uniswap-quotes.ts",
+    "test:chain": "tsx src/tools/chain-info.ts",
+    "test:aave": "tsx src/tools/aave-lending.ts",
+    "test:camelot": "tsx src/tools/camelot-dex.ts",
+    "test:chainlink": "tsx src/tools/chainlink-prices.ts",
+    "test:e2e": "tsx tests/e2e-sepolia.ts",
+    "test:e2e:register": "tsx tests/e2e-sepolia.ts --register"
+  },
+  "dependencies": {
+    "viem": "^2.37.5",
+    "hono": "^4.0.0",
+    "@hono/node-server": "^1.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
