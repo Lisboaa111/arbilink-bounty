@@ -235,6 +235,12 @@ await test('[mainnet] getPairAddress finds WETH/USDC pair', async () => {
   console.log(`        (WETH/USDC pair: ${result.pair})`);
 });
 
+await test('[mainnet] getPairAddress finds WETH/ARB pair', async () => {
+  const result = await getPairAddress(TOKENS.WETH, TOKENS.ARB, 'mainnet');
+  assert(result.exists, 'WETH/ARB pair should exist on Camelot');
+  console.log(`        (WETH/ARB pair: ${result.pair})`);
+});
+
 // --- Chainlink Price Feeds (mainnet) ---
 console.log('\n--- Chainlink Oracle Prices ---');
 
