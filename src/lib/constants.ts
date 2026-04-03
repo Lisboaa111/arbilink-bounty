@@ -123,6 +123,7 @@ export const CHAINLINK_FEEDS: Record<string, string> = {
   'USDC/USD': '0x50834F3163758fcC1Df9973b6e91f0F0F0434aD3',
   'DAI/USD': '0xc5C8E77B397E531B8EC06BFb0048328B30E9eCfB',
   'GMX/USD': '0xDB98056FecFff59D032aB628337A4887110df3dB',
+  'UNI/USD': '0x9C917083fDb403ab5ADbEC26Ee294f6EcAda2720',
 };
 
 // ============================================================
