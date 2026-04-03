@@ -14,6 +14,7 @@
     "test:aave": "tsx src/tools/aave-lending.ts",
     "test:camelot": "tsx src/tools/camelot-dex.ts",
     "test:chainlink": "tsx src/tools/chainlink-prices.ts",
+    "test": "tsx tests/e2e-sepolia.ts",
     "test:e2e": "tsx tests/e2e-sepolia.ts",
     "test:e2e:register": "tsx tests/e2e-sepolia.ts --register"
   },
